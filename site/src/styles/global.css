@@ -37,8 +37,13 @@
   --line: #e4e5ee;
 }
 
+@layer base {
 html {
   scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
 }
 
 body {
@@ -68,4 +73,5 @@ a:focus-visible,
 button:focus-visible {
   outline: 3px solid var(--violet);
   outline-offset: 2px;
+}
 }

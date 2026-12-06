@@ -1,8 +1,8 @@
 # STATUS – Dazzlit platform
 
-**Last updated:** 16 Nov 2026
-**Current phase:** Phase 2, Wave 1 — complete and merged into `main`. Next: Wave 2 (138 pages) when the owner says so.
-**Live site:** not yet. dazzlit.com still runs the old WordPress install on Hostinger.
+**Last updated:** 6 Dec 2026
+**Current phase:** Phase 2, Wave 1 — complete and merged into `main`. Homepage REBUILT 6 Dec 2026 in the NP Digital / WebFX / Thrive global-agency flow (owner decision) — on branch `dazzlit/homepage-agency-flow`, PR #4 to `main` awaiting the owner's merge. Cloudflare Pages are set up by the owner (preview: dazzlit.pages.dev). Next: Wave 2 (138 pages) when the owner says so.
+**Live site:** dazzlit.com still runs the old WordPress install on Hostinger. The new site is deployed on Cloudflare Pages at dazzlit.pages.dev (owner confirmed 2026-12-06).
 
 ## Where we are
 | Area | State |
@@ -48,6 +48,7 @@
 ## Recent sessions
 | Session | Date | What happened | Register |
 |---|---|---|---|
+| S-29 | 6 Dec 2026 | Homepage rebuild — NP Digital / WebFX / Thrive agency flow: T01Home rebuilt, verified locally (75 pages, 0 broken links), pushed to `dazzlit/homepage-agency-flow`, PR #4 to `main` | R-053 |
 | S-28 | 16 Nov 2026 | Batch E — final images (ASO, Marketing Automation, AI Marketing + social share image): all 27 brief images now placed, verified and pushed to `develop` | R-052 |
 | S-27 | 16 Nov 2026 | Batch D hub hero images (eCommerce Marketing, Marketplace Marketing, Reputation Management, Review Generation): 4 more AI-generated WebP images wired into the hub pages, verified and pushed to `develop` | R-051 |
 | S-26 | 16 Nov 2026 | Batch C hub hero images (Media Production, Content Marketing, Digital PR, eCommerce Management): 4 more AI-generated WebP images wired into the hub pages, verified and pushed to `develop` | R-050 |
@@ -78,6 +79,9 @@
 | S-01 | 28–29 Sep 2026 | Setup, keyword research, validation, content plan v1 (864 pages) | R-001 – R-013 |
 
 ## Changelog
+- **2026-12-06 (demo assets):** Owner requested generated proof assets for review (R-055): fictional client logos + logo band, generated team/testimonial portraits, named demo case studies and illustrative scale facts (250+ / 48 / 96%) are live on the PR #4 preview branch ONLY. All marked DEMO in code; replace with real assets before any merge to `main`.
+- **2026-12-06 (v2):** Owner verdict on the homepage rebuild: 'overall look very weak' (R-054). Root cause of the contrast failures found and fixed site-wide: unlayered `a { color }` in global.css was overriding every button/link text colour — base styles moved into `@layer base`. Hero form pill labels fixed, hero photo made visible, type scaled up, seamed case-study image replaced, empty voids removed (Solutions stretch, RFP panel), final CTA wrap fixed. PR #4 updated; merge still the owner's call.
+- **2026-12-06:** Homepage rebuilt (R-053/S-29) in the flow, style, pattern and vibe of npdigital.com (primary), webfx.com and thriveagency.com — all three plus the live homepage inventoried rendered first. New flow: dark full-bleed hero with proposal form in-hero, partner badges, black scale band (6 markets / 20 services / 17 industries / 63 tools — no invented counts), About Our Work with large visual, dark imaged case studies (existing owner-supplied results), numbered Solutions, timeline process, dark Markets, comparison, testimonials, team, Insights, FAQ, RFP, orange rotating-platform CTA band. Build passes (75 pages), link check 11,537 links 0 broken, content check clean. Branch `dazzlit/homepage-agency-flow` commit 782ddc1, PR #4 to `main` — production merge is the owner's call. Still missing: client logo row, client/specialist counts, team photos, pricing prices.
 - **2026-11-16:** Batch E — all 27 brief images now placed on `develop`: ASO (hand holding a phone against a blurred skyline), Marketing Automation (data-centre corridor with violet/orange accent lights), AI Marketing (light installation with flowing violet-orange ribbons), plus the social share image (wide skyline at dusk, 1200×630, wired as the site-wide og:image and twitter:image in BaseLayout). Build passes, link check 11,535 links 0 broken, Lighthouse on the AI Marketing hub 99/93/100/100, LCP 1.97s, CLS 0. Images uploaded via the GitHub website (commit 6574ea6); code pushed via API (commit 934a50f). Remaining from the images/icons/motion plan: the 20 SVG service icons and the CSS-only motion work; the logo/headline overlay on the share image is still to do.
 - **2026-11-16:** Batch D hub hero images on `develop`: eCommerce Marketing (boutique window at dusk), Marketplace Marketing (parcels on a conveyor in warm light), Reputation Management (glass tower reflecting a clear sunset sky), Review Generation (café terrace with warm string lights). Build passes, link check 11,532 links 0 broken, Lighthouse on the eCommerce Marketing hub 99/93/100/100, LCP 2.06s locally (slow VM; to re-check on the deployed site), CLS 0. Images uploaded via the GitHub website (commit 54d339c); code pushed via API (commit 440e14f). 24 of the 27 brief images placed; only Batch E remains (App Store Optimization, Marketing Automation, AI Marketing, plus the social share image).
 - **2026-11-16:** Batch C hub hero images on `develop`: Media Production (camera on a gimbal on a rooftop at sunset), Content Marketing (library-style workspace with large windows), Digital PR (press-conference room with an empty stage and city backdrop), eCommerce Management (warehouse loading area at dusk). Build passes, link check 11,528 links 0 broken, Lighthouse on the Media Production hub 99/93/100/100, LCP 1.84s, CLS 0. Images uploaded via the GitHub website (commit 703f2be); code pushed via API (commit 39817c6). 20 of the 27 brief images placed; 7 hub heroes plus the social share image remain. Owner chose to leave the 41 service pages imageless (no hub-image reuse).
