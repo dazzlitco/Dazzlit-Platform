@@ -138,8 +138,8 @@ const clientLogos = [
     <section class="border-b border-line bg-white py-10 text-center">
       <div class="mx-auto max-w-7xl px-6">
         <p class="text-xs font-bold uppercase tracking-[0.2em] text-slate">Trusted by growing brands in six markets</p>
-        <ul class="mt-7 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
-          {clientLogos.map((logo) => (<li><img src={logo.src} alt={logo.alt} width="220" height="48" loading="lazy" class="h-10 w-auto object-contain opacity-70 transition hover:opacity-100" /></li>))}
+        <ul class="mx-auto mt-7 grid max-w-5xl grid-cols-2 items-center justify-items-center gap-8 sm:grid-cols-3 lg:grid-cols-6">
+          {clientLogos.map((logo) => (<li><img src={logo.src} alt={logo.alt} width="220" height="48" loading="lazy" class="h-9 w-auto max-w-[150px] object-contain opacity-70 transition hover:opacity-100" /></li>))}
         </ul>
       </div>
     </section>
