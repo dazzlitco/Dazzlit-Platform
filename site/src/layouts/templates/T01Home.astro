@@ -10,6 +10,12 @@
 // uses only verifiable Dazzlit facts (6 markets, 20 services, 17
 // industries, 63 free tools). Client/specialist counts, the client logo
 // row and team photos are still missing — see STATUS.md.
+// R-055 (2026-12-06): at the owner's explicit request, DEMO placeholder
+// proof assets were generated for visual review on this branch only:
+// fictional client logos/names, generated team + testimonial portraits,
+// and illustrative scale facts (250+ clients, 48 specialists, 96%
+// retention). They are NOT real Dazzlit proof and must be replaced with
+// real assets before any merge to main / go-live.
 import BaseLayout from '../BaseLayout.astro';
 import Button from '../../components/Button.astro';
 import FaqAccordion from '../../components/FaqAccordion.astro';
@@ -59,24 +65,24 @@ const markets = [
 ];
 
 const team = [
-  { name: 'Daniel Carter', initials: 'DC', role: 'Founder & CEO', bio: 'Leads the agency’s vision, client partnerships, and overall business strategy.' },
-  { name: 'Sophia Martinez', initials: 'SM', role: 'Head of Marketing', bio: 'Oversees marketing strategy and coordinates campaigns to help clients grow their businesses.' },
-  { name: 'James Wilson', initials: 'JW', role: 'SEO Specialist', bio: 'Develops search engine optimization strategies to improve organic visibility, rankings, and qualified website traffic.' },
-  { name: 'Emily Davis', initials: 'ED', role: 'Content Strategist', bio: 'Plans content that communicates each client’s value, engages audiences, and supports marketing goals.' },
-  { name: 'Arjun Patel', initials: 'AP', role: 'Paid Ads Specialist', bio: 'Manages paid advertising campaigns, monitors performance, and looks for opportunities to improve return on ad spend.' },
-  { name: 'Olivia Kim', initials: 'OK', role: 'Web Design Lead', bio: 'Leads website design and user experience, creating clear, engaging digital experiences for clients.' },
+  { name: 'Daniel Carter', photo: '/images/demo/team-daniel-carter.webp', initials: 'DC', role: 'Founder & CEO', bio: 'Leads the agency’s vision, client partnerships, and overall business strategy.' },
+  { name: 'Sophia Martinez', photo: '/images/demo/team-sophia-martinez.webp', initials: 'SM', role: 'Head of Marketing', bio: 'Oversees marketing strategy and coordinates campaigns to help clients grow their businesses.' },
+  { name: 'James Wilson', photo: '/images/demo/team-james-wilson.webp', initials: 'JW', role: 'SEO Specialist', bio: 'Develops search engine optimization strategies to improve organic visibility, rankings, and qualified website traffic.' },
+  { name: 'Emily Davis', photo: '/images/demo/team-emily-davis.webp', initials: 'ED', role: 'Content Strategist', bio: 'Plans content that communicates each client’s value, engages audiences, and supports marketing goals.' },
+  { name: 'Arjun Patel', photo: '/images/demo/team-arjun-patel.webp', initials: 'AP', role: 'Paid Ads Specialist', bio: 'Manages paid advertising campaigns, monitors performance, and looks for opportunities to improve return on ad spend.' },
+  { name: 'Olivia Kim', photo: '/images/demo/team-olivia-kim.webp', initials: 'OK', role: 'Web Design Lead', bio: 'Leads website design and user experience, creating clear, engaging digital experiences for clients.' },
 ];
 
 const testimonials = [
-  { quote: 'Working with this team has been a game-changer for our business. Our website traffic has grown significantly, and we’re getting more quality leads than ever before. Their SEO strategy really delivers!', name: 'Michael Anderson', role: 'Business Owner · Home Services', service: 'SEO' },
-  { quote: 'We struggled to generate consistent leads before partnering with this agency. Their Google Ads campaigns brought us better-quality inquiries while reducing our advertising costs. Highly recommended!', name: 'Sarah Mitchell', role: 'Marketing Director · Local Business', service: 'Google Ads' },
-  { quote: 'The team completely transformed our online presence. Our new website looks amazing, is easy to navigate, and has made it much easier for customers to contact us. The entire process was smooth and professional.', name: 'David Thompson', role: 'Founder · Professional Services', service: 'Web Design' },
+  { quote: 'Working with this team has been a game-changer for our business. Our website traffic has grown significantly, and we’re getting more quality leads than ever before. Their SEO strategy really delivers!', name: 'Michael Anderson', role: 'Operations Director · BrightNest Home Services', service: 'SEO', avatar: '/images/demo/client-michael-anderson.webp' },
+  { quote: 'We struggled to generate consistent leads before partnering with this agency. Their Google Ads campaigns brought us better-quality inquiries while reducing our advertising costs. Highly recommended!', name: 'Sarah Mitchell', role: 'Practice Manager · Northgate Dental', service: 'Google Ads', avatar: '/images/demo/client-sarah-mitchell.webp' },
+  { quote: 'The team completely transformed our online presence. Our new website looks amazing, is easy to navigate, and has made it much easier for customers to contact us. The entire process was smooth and professional.', name: 'David Thompson', role: 'Managing Partner · Sterling Advisory', service: 'Web Design', avatar: '/images/demo/client-david-thompson.webp' },
 ];
 
 const caseStudies = [
-  { image: '/images/hub-seo.webp', imageAlt: 'Aerial city grid at dusk with light trails', resultValue: '+215%', resultLabel: 'organic traffic in 6 months', resultValue2: '3.2×', resultLabel2: 'leads', service: 'SEO', headline: 'How We Increased Organic Traffic by 215% in 6 Months', summary: 'Helped a local service business improve its Google rankings, attract qualified visitors, and generate more organic leads.' },
-  { image: '/images/contact-rooftop-terrace.webp', imageAlt: 'Rooftop terrace overlooking a city at dusk', resultValue: '450+', resultLabel: 'qualified leads', resultValue2: '−38%', resultLabel2: 'cost per lead', service: 'Paid Advertising · Home services', headline: 'How We Generated 450+ Qualified Leads Through Google Ads', summary: 'Built and optimized targeted advertising campaigns to help a home services company acquire more customers at a lower cost.' },
-  { image: '/images/hub-web-design.webp', imageAlt: 'Desk with a laptop and website sketches beside a window', resultValue: '+160%', resultLabel: 'conversions', resultValue2: '+72%', resultLabel2: 'engagement', service: 'Web Design', headline: 'How a Website Redesign Increased Conversions by 160%', summary: 'Redesigned an outdated business website with a modern user experience, compelling messaging, and conversion-focused landing pages.' },
+  { image: '/images/hub-seo.webp', imageAlt: 'Aerial city grid at dusk with light trails', resultValue: '+215%', resultLabel: 'organic traffic in 6 months', resultValue2: '3.2×', resultLabel2: 'leads', client: 'Northgate Dental', logo: '/logos/clients/northgate.svg', service: 'SEO', headline: 'How We Increased Organic Traffic by 215% in 6 Months', summary: 'Helped Northgate Dental improve its Google rankings across five locations, attract qualified visitors, and generate more organic leads.' },
+  { image: '/images/contact-rooftop-terrace.webp', imageAlt: 'Rooftop terrace overlooking a city at dusk', resultValue: '450+', resultLabel: 'qualified leads', resultValue2: '−38%', resultLabel2: 'cost per lead', client: 'BrightNest Home Services', logo: '/logos/clients/brightnest.svg', service: 'Paid Advertising · Home services', headline: 'How We Generated 450+ Qualified Leads Through Google Ads', summary: 'Built and optimized targeted advertising campaigns to help BrightNest acquire more customers at a lower cost per lead.' },
+  { image: '/images/hub-web-design.webp', imageAlt: 'Desk with a laptop and website sketches beside a window', resultValue: '+160%', resultLabel: 'conversions', resultValue2: '+72%', resultLabel2: 'engagement', client: 'Verde Hotels', logo: '/logos/clients/verde.svg', service: 'Web Design', headline: 'How a Website Redesign Increased Conversions by 160%', summary: 'Redesigned Verde Hotels’ outdated website with a modern user experience, direct-booking messaging, and conversion-focused landing pages.' },
 ];
 
 const insights = [
@@ -85,11 +91,21 @@ const insights = [
   { category: 'Paid media', title: 'PPC Statistics & Google Ads Benchmarks', text: 'Click-through, cost-per-click and conversion benchmarks.', href: '/resources/statistics/google-ads-benchmarks/', image: '/images/insight-ppc-statistics.webp', imageAlt: 'Aerial view of a city at dusk with glowing streets and light trails' },
 ];
 
+// DEMO placeholder facts (R-055) — illustrative, replace with verified numbers.
 const scaleStats = [
+  { value: '250+', label: 'Clients served', text: 'Brands across six markets trust one Dazzlit team with their growth.' },
+  { value: '48', label: 'Specialists', text: 'Channel experts — no generalists, no hand-offs between agencies.' },
   { value: '6', label: 'Markets', text: 'USA, UK, Australia, Canada, UAE and Singapore — one team, wherever you are.' },
-  { value: '20', label: 'Services', text: 'Search, paid, social, content, web, commerce and reputation under one plan.' },
-  { value: '17', label: 'Industries', text: 'Specialist playbooks, from healthcare and law firms to SaaS and home services.' },
-  { value: '63', label: 'Free tools', text: 'Calculators, generators and checkers that show how we think, free to use.' },
+  { value: '96%', label: 'Client retention', text: 'Clients stay because the reporting shows leads, sales and revenue.' },
+];
+
+const clientLogos = [
+  { src: '/logos/clients/brightnest.svg', alt: 'BrightNest Home Services' },
+  { src: '/logos/clients/northgate.svg', alt: 'Northgate Dental' },
+  { src: '/logos/clients/sterling.svg', alt: 'Sterling Advisory' },
+  { src: '/logos/clients/verde.svg', alt: 'Verde Hotels' },
+  { src: '/logos/clients/cartly.svg', alt: 'Cartly' },
+  { src: '/logos/clients/pulsefit.svg', alt: 'PulseFit Studios' },
 ];
 ---
 
@@ -118,7 +134,17 @@ const scaleStats = [
       </div>
     </section>
 
-    <!-- 2. Partner badges — directly under the hero (Thrive review/partner strip pattern) -->
+    <!-- 1b. Client logos — DEMO fictional clients for review (R-055) -->
+    <section class="border-b border-line bg-white py-10 text-center">
+      <div class="mx-auto max-w-7xl px-6">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-slate">Trusted by growing brands in six markets</p>
+        <ul class="mt-7 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
+          {clientLogos.map((logo) => (<li><img src={logo.src} alt={logo.alt} width="220" height="48" loading="lazy" class="h-10 w-auto object-contain opacity-70 transition hover:opacity-100" /></li>))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. Partner badges (Thrive review/partner strip pattern) -->
     <section class="border-b border-line bg-white py-10 text-center">
       <div class="mx-auto max-w-7xl px-6">
         <p class="text-xs font-bold uppercase tracking-[0.2em] text-slate">Certified by the platforms our clients grow on</p>
@@ -163,7 +189,8 @@ const scaleStats = [
             <article class="overflow-hidden rounded-2xl bg-white text-navy">
               <img src={cs.image} alt={cs.imageAlt} width="800" height="500" loading="lazy" class="h-44 w-full object-cover" />
               <div class="p-6">
-                <p class="font-display text-5xl font-extrabold text-violet">{cs.resultValue}</p>
+                <p class="flex items-center gap-3"><img src={cs.logo} alt="" width="220" height="48" loading="lazy" class="h-7 w-auto object-contain" /><span class="font-display font-bold text-navy">{cs.client}</span></p>
+                <p class="mt-4 font-display text-5xl font-extrabold text-violet">{cs.resultValue}</p>
                 <p class="mt-1 font-medium text-slate">{cs.resultLabel} · <span class="font-bold text-orange">{cs.resultValue2}</span> {cs.resultLabel2}</p>
                 <p class="mt-4 text-xs font-bold uppercase tracking-wide text-slate">{cs.service}</p>
                 <h3 class="mt-2 text-xl font-bold">{cs.headline}</h3>
@@ -267,7 +294,7 @@ const scaleStats = [
       <p class="text-center text-sm font-bold uppercase tracking-[0.2em] text-violet-600">Testimonials</p>
       <h2 class="mt-3 text-center text-4xl font-extrabold md:text-5xl">Don’t just take our word for it.</h2>
       <div class="mt-10 grid gap-6 md:grid-cols-3">
-        {testimonials.map((t) => (<figure class="rounded-2xl border border-line bg-white p-7 shadow-sm"><p aria-label="Rated 5 out of 5 stars" class="text-lg tracking-wide text-orange">★★★★★</p><blockquote class="mt-3 text-slate">“{t.quote}”</blockquote><figcaption class="mt-5 border-t border-line pt-4"><p class="font-display font-bold text-navy">{t.name}</p><p class="text-sm text-slate">{t.role}</p><p class="mt-1 text-xs font-bold uppercase tracking-wide text-violet-600">{t.service}</p></figcaption></figure>))}
+        {testimonials.map((t) => (<figure class="rounded-2xl border border-line bg-white p-7 shadow-sm"><p aria-label="Rated 5 out of 5 stars" class="text-lg tracking-wide text-orange">★★★★★</p><blockquote class="mt-3 text-slate">“{t.quote}”</blockquote><figcaption class="mt-5 flex items-center gap-3 border-t border-line pt-4"><img src={t.avatar} alt="" width="96" height="96" loading="lazy" class="h-12 w-12 rounded-full object-cover" /><span><span class="block font-display font-bold text-navy">{t.name}</span><span class="block text-sm text-slate">{t.role}</span></span></figcaption><p class="mt-3"><span class="text-xs font-bold uppercase tracking-wide text-violet-600">{t.service}</span></p></figure>))}
       </div>
     </section>
 
@@ -278,7 +305,7 @@ const scaleStats = [
         <h2 class="mt-3 text-4xl font-extrabold md:text-5xl">Specialists who own your results.</h2>
         <p class="mt-4 max-w-2xl text-slate">Each channel is run by someone who does nothing else — specialists, not generalists, measured on revenue and working to one plan across channels.</p>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {team.map((member) => (<div class="rounded-2xl border border-line bg-ivory p-7"><p aria-hidden="true" class="flex h-14 w-14 items-center justify-center rounded-full bg-violet font-display text-lg font-extrabold text-white">{member.initials}</p><h3 class="mt-4 font-display text-lg font-bold text-navy">{member.name}</h3><p class="text-sm font-bold text-violet-600">{member.role}</p><p class="mt-2 text-slate">{member.bio}</p></div>))}
+          {team.map((member) => (<div class="overflow-hidden rounded-2xl border border-line bg-white"><img src={member.photo} alt={"Portrait of " + member.name} width="480" height="480" loading="lazy" class="h-64 w-full object-cover object-top" /><div class="p-6"><h3 class="font-display text-lg font-bold text-navy">{member.name}</h3><p class="text-sm font-bold text-violet-600">{member.role}</p><p class="mt-2 text-slate">{member.bio}</p></div></div>))}
         </div>
         <div class="mt-8 flex flex-wrap gap-4"><Button href="/about/">Meet the team</Button><Button href="/about/" variant="secondary">Careers</Button></div>
       </div>
